@@ -1,10 +1,11 @@
-// Service Worker para HazelTest (Modo Offline y Cache PWA v9)
-const CACHE_NAME = 'hazeltest-cache-v9';
+// Service Worker para HazelTest (Modo Offline y Cache PWA v10)
+const CACHE_NAME = 'hazeltest-cache-v10';
 
 const STATIC_ASSETS = [
   '/',
   '/articulos/',
   '/articulos/estructura-del-buque-conocimientos-marineros.html',
+  '/articulos/inspector-y-contralor-general-de-marina.html',
   '/articulos/tdah-en-adultos-sintomas-diagnostico-asrs.html',
   '/articulos/estilos-de-apego-ansioso-evitativo-seguro.html',
   '/articulos/examen-psicometrico-semar-guia-consejos.html',
@@ -41,6 +42,8 @@ const STATIC_ASSETS = [
   '/terminos-y-condiciones.html',
   '/hazeltest-og.webp',
   '/hazeltest.ico',
+  '/icon-192.png',
+  '/icon-512.png',
   '/hazeltest-theme.css',
   '/hazeltest-app.js',
   '/manifest.json'

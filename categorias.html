@@ -16,7 +16,7 @@
     </script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Explora todas las categorías de HazelTest: preparación para la Secretaría de Marina SEMAR, tests de personalidad, salud emocional y quizzes de cultura general.">
+    <meta name="description" content="Explora todas las categorías de HazelTest: preparación para la Secretaría de Marina SEMAR, tests de personalidad, salud emocional y biblioteca de 44 guías.">
     <meta name="keywords" content="categorias quizzes, tests online gratis, cultura naval, tests psicologicos, hazeltest">
     <link rel="canonical" href="https://hazeltest.com/categorias.html">
     <!-- Geo & Localization Tags -->
@@ -36,22 +36,19 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://hazeltest.com/categorias.html">
     <meta property="og:title" content="Categorías de Tests y Quizzes Online Gratis | HazelTest">
-    <meta property="og:description" content="Explora todas las categorías de HazelTest: preparación para la Secretaría de Marina SEMAR, tests de personalidad, salud emocional y quizzes de cultura general.">
-    <!-- <meta property="og:image" content="https://hazeltest.com/hazeltest-og.webp"> -->
-    <meta property="twitter:card" content="summary">
+    <meta property="og:description" content="Explora todas las categorías de HazelTest: preparación para la Secretaría de Marina SEMAR, tests de personalidad, salud emocional y biblioteca de 44 guías.">
+    <meta property="og:image" content="https://hazeltest.com/hazeltest-og.webp">
+    <meta property="twitter:card" content="summary_large_image">
     <meta property="twitter:url" content="https://hazeltest.com/categorias.html">
     <meta property="twitter:title" content="Categorías de Quizzes y Tests - HazelTest">
     <meta property="twitter:description" content="Explora diversas categorías de quizzes y tests en HazelTest. Encuentra desafíos sobre Marina, temas sociales, personalidad y mucho más.">
-    <!-- <meta property="twitter:image" content="https://hazeltest.com/hazeltest-og.webp"> -->
+    <meta property="twitter:image" content="https://hazeltest.com/hazeltest-og.webp">
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
-    <!-- Iconos para categorías -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/heroicons/2.1.3/24/outline/users.svg" rel="preload" as="image">
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/heroicons/2.1.3/24/outline/anchor.svg" rel="preload" as="image">
-
 
     <style>
         body { font-family: 'Inter', sans-serif; }
@@ -78,7 +75,7 @@
     <link rel="manifest" href="/manifest.json">
     <meta name="theme-color" content="#4F46E5">
     <link rel="stylesheet" href="/hazeltest-theme.css">
-    <script src="/hazeltest-app.js?v=2.0"></script>
+    <script src="/hazeltest-app.js?v=2.1"></script>
 
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8587395236666686" crossorigin="anonymous"></script>
@@ -90,18 +87,24 @@
             <a href="/" class="text-2xl font-bold text-indigo-600">HazelTest</a>
             <div class="hidden md:flex space-x-6 items-center">
                 <a href="/" class="text-gray-600 hover:text-indigo-600 transition duration-300">Inicio</a>
-                <a href="#" class="text-indigo-600 font-semibold transition duration-300">Categorías</a> <!-- Activo -->
+                <a href="/articulos/" class="text-gray-600 hover:text-indigo-600 transition duration-300">Artículos</a>
+                <a href="/categorias.html" class="text-indigo-600 font-semibold transition duration-300">Categorías</a>
+                <a href="/marina/test.html" class="text-gray-600 hover:text-blue-600 transition duration-300">Marina</a>
+                <a href="/social/test.html" class="text-gray-600 hover:text-emerald-600 transition duration-300">Psicología</a>
                 <a href="/contacto.html" class="text-gray-600 hover:text-indigo-600 transition duration-300">Contacto</a>
             </div>
             <div class="md:hidden">
-                <button id="mobile-menu-button" class="text-gray-600 focus:outline-none">
+                <button id="mobile-menu-button" class="text-gray-600 focus:outline-none" aria-label="Abrir menú">
                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                 </button>
             </div>
         </nav>
-         <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
+        <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
             <a href="/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Inicio</a>
-            <a href="#" class="block px-4 py-2 text-indigo-600 bg-indigo-50 font-semibold">Categorías</a> <!-- Activo -->
+            <a href="/articulos/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Artículos y Guías</a>
+            <a href="/categorias.html" class="block px-4 py-2 text-indigo-600 bg-indigo-50 font-semibold">Categorías</a>
+            <a href="/marina/test.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Marina</a>
+            <a href="/social/test.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Psicología</a>
             <a href="/contacto.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Contacto</a>
         </div>
     </header>
@@ -110,12 +113,12 @@
         <div class="text-center mb-12">
              <h1 class="text-3xl md:text-4xl font-bold text-gray-800">Categorías de Tests y Quizzes Online: SEMAR y Psicología</h1>
              <p class="text-lg text-gray-600 mt-4 max-w-2xl mx-auto">
-                En HazelTest, te ofrecemos una variedad de categorías temáticas para que pongas a prueba tus conocimientos y te diviertas aprendiendo. Cada categoría agrupa diferentes tipos de quizzes, desde desafíos de conocimiento específico hasta tests de personalidad. Navega, elige tu área de interés y ¡comienza la aventura del saber!
+                En HazelTest te ofrecemos áreas temáticas especializadas para que pongas a prueba tus conocimientos y aprendas activamente: desde simuladores navales de la SEMAR hasta tests psicométricos y nuestra biblioteca editorial.
              </p>
         </div>
 
-        <!-- Grid de Categorías Visibles (Actualizado) -->
-        <div id="categorias-grid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 md:gap-8">
+        <!-- Grid de 4 Categorías -->
+        <div id="categorias-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8">
 
             <!-- Tarjeta de Categoría Marina -->
             <a href="/marina/test.html" class="block bg-white p-6 rounded-lg shadow-md border border-transparent transition duration-300 ease-in-out category-card text-center hover:no-underline">
@@ -124,23 +127,44 @@
                       <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 6A1.5 1.5 0 0 1 15 7.5v1.5a1.5 1.5 0 0 1-1.5 1.5H12v1.5a1.5 1.5 0 0 1-1.5 1.5H9a1.5 1.5 0 0 1-1.5-1.5V10.5a1.5 1.5 0 0 1 1.5-1.5h1.5V7.5A1.5 1.5 0 0 1 12 6h1.5Zm0 0A1.5 1.5 0 0 0 12 4.5v-1.5a1.5 1.5 0 0 0-3 0V6A1.5 1.5 0 0 0 10.5 7.5H12a1.5 1.5 0 0 0 1.5-1.5Z M3.75 13.5a.75.75 0 0 0-1.5 0v4.5a.75.75 0 0 0 1.5 0v-4.5Zm16.5 0a.75.75 0 0 0-1.5 0v4.5a.75.75 0 0 0 1.5 0v-4.5Z M6 15a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3A.75.75 0 0 1 6 15Zm12 0a.75.75 0 0 1 .75.75v3a.75.75 0 0 1-1.5 0v-3a.75.75 0 0 1 .75-.75Z M12 12.75a3 3 0 0 0-3 3v6a3 3 0 0 0 6 0v-6a3 3 0 0 0-3-3Z" />
                     </svg>
                  </div>
-                <h3 class="text-xl font-semibold mb-2 text-blue-700">Marina</h3>
-                <p class="text-gray-600 text-sm">Sumérgete en el mundo naval con quizzes sobre funcionarios, historia marítima, legislación específica, tácticas y conocimientos esenciales para marinos.</p>
+                <h3 class="text-xl font-semibold mb-2 text-blue-700">Marina SEMAR</h3>
+                <p class="text-gray-600 text-sm">Simulador de Cultura Naval (469 reactivos), Examen Psicométrico, Estructura del Buque, Grados y Funcionarios de la Armada.</p>
             </a>
 
-            <!-- Tarjeta de Categoría Social (Enlace Corregido) -->
+            <!-- Tarjeta de Categoría Social -->
             <a href="/social/test.html" class="block bg-white p-6 rounded-lg shadow-md border border-transparent transition duration-300 ease-in-out category-card text-center hover:no-underline">
                  <div class="flex justify-center mb-4">
                      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-green-500">
                        <path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 0 0 3.741-.479 3 3 0 0 0-4.682-2.72m.94 3.198.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0 1 12 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 0 1 6 18.719m12 0a5.971 5.971 0 0 0-.94-3.197m0 0A5.995 5.995 0 0 0 12 12.75a5.995 5.995 0 0 0-5.06-3.197M12 12.75a5.995 5.995 0 0 1 5.06 3.197M12 12.75A5.995 5.995 0 0 0 6.94 15.947M12 12.75l-.001-.031c0-.225.012-.447.037-.666A11.944 11.944 0 0 0 12 3c2.17 0 4.207-.576 5.963-1.584A6.062 6.062 0 0 0 18 6.281m0 0V3.031m0 0A5.995 5.995 0 0 0 12 9m6-2.719A5.995 5.995 0 0 1 12 9m0 0A5.995 5.995 0 0 0 6 6.281m0 0V3.031m0 0A5.995 5.995 0 0 1 12 9m-6 2.719A5.995 5.995 0 0 0 12 9" />
                      </svg>
                  </div>
-                <h3 class="text-xl font-semibold mb-2 text-green-700">Social</h3>
-                <p class="text-gray-600 text-sm">Explora tu interior con tests de personalidad y descubre más sobre tus rasgos, preferencias y cómo te relacionas con los demás.</p>
+                <h3 class="text-xl font-semibold mb-2 text-green-700">Psicología y Social</h3>
+                <p class="text-gray-600 text-sm">Explora tu bienestar con tests psicométricos de ansiedad (GAD-7), autoestima (Rosenberg), TDAH, estilos de apego y personalidad.</p>
             </a>
-            <!-- Aquí irían otras categorías -->
 
-        </div> <!-- Fin del grid -->
+            <!-- Tarjeta de Biblioteca de Artículos -->
+            <a href="/articulos/" class="block bg-white p-6 rounded-lg shadow-md border border-transparent transition duration-300 ease-in-out category-card text-center hover:no-underline">
+                 <div class="flex justify-center mb-4">
+                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-indigo-500">
+                       <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 0 0 6 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 0 1 6 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 0 1 6-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0 0 18 18a8.967 8.967 0 0 0-6 2.292m0-14.25v14.25" />
+                     </svg>
+                 </div>
+                <h3 class="text-xl font-semibold mb-2 text-indigo-700">Biblioteca de Artículos</h3>
+                <p class="text-gray-600 text-sm">Consulta nuestras 44 guías educativas originales sobre doctrina e historia de la Armada de México, derecho del mar y salud mental.</p>
+            </a>
+
+            <!-- Tarjeta de Estudio Personalizado -->
+            <a href="/mi-estudio.html" class="block bg-white p-6 rounded-lg shadow-md border border-transparent transition duration-300 ease-in-out category-card text-center hover:no-underline">
+                 <div class="flex justify-center mb-4">
+                     <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-12 h-12 text-amber-500">
+                       <path stroke-linecap="round" stroke-linejoin="round" d="M4.26 10.147a60.438 60.438 0 0 0-.491 6.347A48.62 48.62 0 0 1 12 20.904a48.62 48.62 0 0 1 8.232-4.41 60.46 60.46 0 0 0-.491-6.347m-15.482 0a50.636 50.636 0 0 0-2.658-.813A59.906 59.906 0 0 1 12 3.493a59.903 59.903 0 0 1 10.399 5.84c-.896.248-1.783.52-2.658.814m-15.482 0A50.717 50.717 0 0 1 12 13.489a50.702 50.702 0 0 1 7.74-3.342M6.75 15a.75.75 0 1 0 0-1.5.75.75 0 0 0 0 1.5Zm0 0v-3.675A55.378 55.378 0 0 1 12 8.443m-7.007 11.55A5.981 5.981 0 0 0 6.75 15.75v-1.5" />
+                     </svg>
+                 </div>
+                <h3 class="text-xl font-semibold mb-2 text-amber-700">Generador de Examen</h3>
+                <p class="text-gray-600 text-sm">Crea y practica tus propios bancos de preguntas personalizados en formato JSON/CSV con seguimiento de aciertos.</p>
+            </a>
+
+        </div>
     </main>
 
     <footer class="bg-gray-800 text-gray-300 py-8 mt-auto">

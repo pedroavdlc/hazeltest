@@ -5,7 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tests de Psicología, Personalidad y Bienestar Online | HazelTest</title>
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
-    <meta name="description" content="Descubre quién eres y profundiza en tu bienestar emocional con nuestros tests de psicología, personalidad, autoconocimiento y salud mental 100% gratis.">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-K4TEPLD75E"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-K4TEPLD75E');
+    </script>
+
+    <meta name="description" content="Descubre quién eres y profundiza en tu bienestar emocional con nuestros tests de psicología, personalidad, TDAH, apego y salud mental 100% gratis.">
     <meta name="keywords" content="tests psicologicos gratis, test de personalidad online, autoconocimiento, salud mental">
     
     <link rel="canonical" href="https://hazeltest.com/social/test.html">
@@ -32,6 +42,7 @@
     <link rel="stylesheet" href="/hazeltest-theme.css">
     
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -76,7 +87,9 @@
             </a>
             <div class="hidden md:flex space-x-6 items-center">
                 <a href="/" class="text-gray-600 hover:text-indigo-600 font-medium">Inicio</a>
+                <a href="/articulos/" class="text-gray-600 hover:text-indigo-600 font-medium">Artículos</a>
                 <a href="/categorias.html" class="text-gray-600 hover:text-indigo-600 font-medium">Categorías</a>
+                <a href="/marina/test.html" class="text-gray-600 hover:text-blue-600 font-medium">Marina</a>
                 <span class="text-indigo-600 font-semibold">Social</span>
                 <a href="/contacto.html" class="text-gray-600 hover:text-indigo-600 font-medium">Contacto</a>
             </div>
@@ -88,7 +101,9 @@
         </nav>
         <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
             <a href="/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Inicio</a>
+            <a href="/articulos/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Artículos y Guías</a>
             <a href="/categorias.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Categorías</a>
+            <a href="/marina/test.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Marina</a>
             <span class="block px-4 py-2 text-indigo-600 bg-indigo-50 font-semibold">Social</span>
             <a href="/contacto.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Contacto</a>
         </div>
@@ -194,6 +209,51 @@
                 <p class="text-gray-600 text-sm">Descubre tu nivel de agotamiento mental y sobrecarga ocupacional o académica.</p>
             </a>
 
+        </div>
+
+        <!-- Guías y Artículos de Psicología y Bienestar -->
+        <div class="mt-14">
+            <div class="flex items-center justify-between mb-6 pb-2 border-b border-gray-300">
+                <div class="flex items-center">
+                    <span class="text-2xl mr-3">🧠</span>
+                    <h2 class="text-2xl font-bold text-gray-800">Guías y Artículos de Psicología y Salud Emocional</h2>
+                </div>
+                <a href="/articulos/" class="text-emerald-600 hover:underline text-sm font-semibold">Ver los 22 artículos ➔</a>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <a href="/articulos/tdah-en-adultos-sintomas-diagnostico-asrs.html" class="bg-white p-5 rounded-lg shadow-sm border border-gray-200 hover:border-indigo-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-indigo-700 uppercase tracking-wider block mb-1">Neurodivergencia</span>
+                        <h3 class="font-bold text-gray-900 text-sm mb-2 hover:text-indigo-600">TDAH en Adultos: Síntomas y Escala ASRS v1.1</h3>
+                        <p class="text-xs text-gray-600 line-clamp-3">Cómo identificar inatención, parálisis ejecutiva e hiperactividad mental en la edad adulta.</p>
+                    </div>
+                    <span class="text-xs text-indigo-600 font-bold mt-3 block">Leer guía ➔</span>
+                </a>
+                <a href="/articulos/estilos-de-apego-ansioso-evitativo-seguro.html" class="bg-white p-5 rounded-lg shadow-sm border border-gray-200 hover:border-pink-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-pink-700 uppercase tracking-wider block mb-1">Vínculos Afectivos</span>
+                        <h3 class="font-bold text-gray-900 text-sm mb-2 hover:text-pink-600">Estilos de Apego en Adultos: Seguro, Ansioso y Evitativo</h3>
+                        <p class="text-xs text-gray-600 line-clamp-3">Cómo se forman nuestros patrones de vinculación afectiva y cómo construir seguridad emocional.</p>
+                    </div>
+                    <span class="text-xs text-pink-600 font-bold mt-3 block">Leer guía ➔</span>
+                </a>
+                <a href="/articulos/trastorno-ansiedad-generalizada-gad7.html" class="bg-white p-5 rounded-lg shadow-sm border border-gray-200 hover:border-teal-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-teal-700 uppercase tracking-wider block mb-1">Psicometría Clínica</span>
+                        <h3 class="font-bold text-gray-900 text-sm mb-2 hover:text-teal-600">Ansiedad Generalizada y la Escala GAD-7</h3>
+                        <p class="text-xs text-gray-600 line-clamp-3">Interpretación de puntajes, síntomas físicos de hiperactivación y estrategias basadas en evidencia.</p>
+                    </div>
+                    <span class="text-xs text-teal-600 font-bold mt-3 block">Leer guía ➔</span>
+                </a>
+                <a href="/articulos/escala-autoestima-rosenberg-psicometria.html" class="bg-white p-5 rounded-lg shadow-sm border border-gray-200 hover:border-emerald-500 hover:shadow-md transition flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold text-emerald-700 uppercase tracking-wider block mb-1">Autoconocimiento</span>
+                        <h3 class="font-bold text-gray-900 text-sm mb-2 hover:text-emerald-600">La Escala de Autoestima de Rosenberg (RSES)</h3>
+                        <p class="text-xs text-gray-600 line-clamp-3">Historia, validez psicométrica y claves para fortalecer la autovaloración saludable.</p>
+                    </div>
+                    <span class="text-xs text-emerald-600 font-bold mt-3 block">Leer guía ➔</span>
+                </a>
+            </div>
         </div>
 
         <div class="mt-16 pt-8 border-t border-gray-300 text-center">

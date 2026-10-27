@@ -5,13 +5,14 @@
     'use strict';
 
     // 1. Registro de Service Worker para PWA Offline con auto-actualización
+    const CURRENT_CACHE = 'hazeltest-cache-v10';
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
             // Purgar cachés antiguas si existen
             if ('caches' in window) {
                 caches.keys().then(keys => {
                     keys.forEach(key => {
-                        if (key.startsWith('hazeltest-cache-') && key !== 'hazeltest-cache-v7') {
+                        if (key.startsWith('hazeltest-cache-') && key !== CURRENT_CACHE) {
                             console.log('Limpiando caché antigua del navegador:', key);
                             caches.delete(key);
                         }
@@ -19,9 +20,9 @@
                 });
             }
 
-            navigator.serviceWorker.register('/sw.js?v=4.3')
+            navigator.serviceWorker.register('/sw.js?v=4.4')
                 .then(reg => {
-                    console.log('✓ Service Worker v4.2 registrado:', reg.scope);
+                    console.log('✓ Service Worker v4.4 registrado:', reg.scope);
                     reg.update(); // Forzar verificación de actualización
                 })
                 .catch(err => console.debug('Service Worker no registrado:', err));
@@ -110,6 +111,9 @@
 
     // 3. Modo Oscuro
     function initDarkMode() {
+        if (window.tailwind) {
+            window.tailwind.config = Object.assign(window.tailwind.config || {}, { darkMode: 'class' });
+        }
         const theme = localStorage.getItem('ht_theme') || 'light';
         if (theme === 'dark') {
             document.documentElement.classList.add('dark');
@@ -143,10 +147,12 @@
         const streakEl = document.getElementById('ht-streak-count');
         const rangoEl = document.getElementById('ht-rank-name');
         const xpEl = document.getElementById('ht-xp-count');
+        const mobileRangoEl = document.getElementById('ht-mobile-rank-icon');
 
         if (streakEl) streakEl.textContent = streak;
         if (rangoEl) rangoEl.textContent = `${rango.icon} ${rango.nombre}`;
         if (xpEl) xpEl.textContent = `${xp} XP`;
+        if (mobileRangoEl) mobileRangoEl.textContent = `${rango.icon} ${rango.nombre}`;
     }
 
     function renderTopbarControls() {
@@ -155,7 +161,7 @@
 
         const controls = document.createElement('div');
         controls.id = 'ht-topbar-controls';
-        controls.className = 'flex items-center space-x-3 text-xs md:text-sm';
+        controls.className = 'flex items-center space-x-2 md:space-x-3 text-xs md:text-sm';
 
         const xp = obtenerXP();
         const rango = obtenerRango(xp);
@@ -163,10 +169,11 @@
         const isDark = document.documentElement.classList.contains('dark');
 
         controls.innerHTML = `
-            <div class="hidden sm:flex items-center space-x-2 bg-indigo-50 dark:bg-gray-800 text-indigo-900 dark:text-indigo-200 px-3 py-1.5 rounded-full border border-indigo-100 dark:border-gray-700 shadow-sm">
-                <span title="Días consecutivos de estudio">🔥 <strong id="ht-streak-count">${streak}</strong> d</span>
+            <div class="flex items-center space-x-1.5 sm:space-x-2 bg-indigo-50 dark:bg-gray-800 text-indigo-900 dark:text-indigo-200 px-2.5 sm:px-3 py-1 sm:py-1.5 rounded-full border border-indigo-100 dark:border-gray-700 shadow-sm text-[11px] sm:text-xs">
+                <span title="Días consecutivos de estudio">🔥 <strong id="ht-streak-count">${streak}</strong><span class="hidden sm:inline"> d</span></span>
                 <span class="text-gray-300 dark:text-gray-600">|</span>
-                <span id="ht-rank-name" class="font-semibold" title="Rango naval">${rango.icon} ${rango.nombre}</span>
+                <span id="ht-rank-name" class="hidden sm:inline font-semibold" title="Rango naval">${rango.icon} ${rango.nombre}</span>
+                <span id="ht-mobile-rank-icon" class="sm:hidden font-semibold" title="Rango naval">${rango.icon} ${rango.nombre}</span>
                 <span class="text-gray-300 dark:text-gray-600">|</span>
                 <span id="ht-xp-count" class="text-indigo-600 dark:text-indigo-400 font-bold">${xp} XP</span>
             </div>

@@ -49,6 +49,7 @@
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8587395236666686" crossorigin="anonymous"></script>
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -76,6 +77,7 @@
             <a href="/" class="text-2xl font-bold text-indigo-600">HazelTest</a>
             <div class="hidden md:flex space-x-6 items-center">
                 <a href="/" class="text-gray-600 hover:text-indigo-600 transition duration-300">Inicio</a>
+                <a href="/articulos/" class="text-gray-600 hover:text-indigo-600 transition duration-300">Artículos</a>
                 <a href="/categorias.html" class="text-gray-600 hover:text-indigo-600 transition duration-300">Categorías</a>
                 <a href="/marina/test.html" class="text-gray-600 hover:text-indigo-600 transition duration-300">Marina</a>
                 <a href="/social/test.html" class="text-gray-600 hover:text-indigo-600 transition duration-300">Social</a>
@@ -89,6 +91,7 @@
         </nav>
         <div id="mobile-menu" class="md:hidden hidden bg-white border-t border-gray-200">
             <a href="/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Inicio</a>
+            <a href="/articulos/" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Artículos y Guías</a>
             <a href="/categorias.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Categorías</a>
             <a href="/marina/test.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Marina</a>
             <a href="/social/test.html" class="block px-4 py-2 text-gray-600 hover:bg-gray-100">Social</a>
@@ -113,7 +116,8 @@
                 </div>
                 <ul class="space-y-3 pl-2">
                     <li><a href="/" class="text-indigo-600 hover:underline flex items-center"><span class="mr-2">👉</span> Página Principal (Inicio)</a></li>
-                    <li><a href="/articulos/" class="text-blue-700 font-bold hover:underline flex items-center"><span class="mr-2">👉</span> Biblioteca de Artículos (+40 Guías Educativas)</a></li>
+                    <li><a href="/articulos/" class="text-blue-700 font-bold hover:underline flex items-center"><span class="mr-2">👉</span> Biblioteca de Artículos (44 Guías Educativas)</a></li>
+                    <li><a href="/mi-estudio.html" class="text-indigo-600 hover:underline flex items-center"><span class="mr-2">👉</span> Generador de Examen Personalizado (Mi Estudio)</a></li>
                     <li><a href="/categorias.html" class="text-indigo-600 hover:underline flex items-center"><span class="mr-2">👉</span> Todas las Categorías</a></li>
                     <li><a href="/acerca-de.html" class="text-indigo-600 hover:underline flex items-center"><span class="mr-2">👉</span> Acerca de HazelTest (Misión y Equipo)</a></li>
                     <li><a href="/contacto.html" class="text-indigo-600 hover:underline flex items-center"><span class="mr-2">👉</span> Contacto y Soporte</a></li>
@@ -149,6 +153,7 @@
                     <li><a href="/marina/estudio/test-psicometrico-semar.html" class="text-sky-700 font-bold hover:text-sky-900 hover:underline flex items-center"><span class="mr-2">🔹</span> Simulador de Examen Psicométrico SEMAR (25 Reactivos)</a></li>
                     <li><a href="/marina/estudio/test-estructura-del-buque.html" class="text-amber-700 font-bold hover:text-amber-900 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Estructura del Buque (Conocimientos Marineros)</a></li>
                     <li><a href="/marina/estudio/test-grados-jerarquias.html" class="text-gray-700 hover:text-blue-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Grados y Jerarquías SEMAR</a></li>
+                    <li><a href="/marina/estudio/temario/progreso-estudio.html" class="text-gray-700 hover:text-blue-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Temario Oficial y Progreso de Estudio (17 Temas)</a></li>
                     <li><a href="/marina/estudio/funcionarios/funcionarios-de-marina.html" class="text-gray-700 hover:text-blue-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Módulo: Funcionarios de Marina</a></li>
                     <li><a href="/marina/estudio/funcionarios/identifica-por-imagen-funcionarios.html" class="text-gray-700 hover:text-blue-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Identifica por Imagen</a></li>
                     <li><a href="/marina/estudio/funcionarios/contra-el-reloj-funcionarios.html" class="text-gray-700 hover:text-blue-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Contra el Reloj (Funcionarios)</a></li>
@@ -168,13 +173,15 @@
                     <h2 class="text-xl font-bold text-green-800">Categoría Social y Psicología</h2>
                 </div>
                 <ul class="space-y-3 pl-2">
-                    <li><a href="/social/test.html" class="text-green-600 font-semibold hover:underline flex items-center"><span class="mr-2">👉</span> Portal de Tests Sociales</a></li>
-                    <li><a href="/social/test-de-personalidad.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Personalidad</a></li>
+                    <li><a href="/social/test.html" class="text-green-600 font-semibold hover:underline flex items-center"><span class="mr-2">👉</span> Portal de Tests Sociales y Psicología</a></li>
+                    <li><a href="/social/test-de-tdah.html" class="text-indigo-700 font-bold hover:text-indigo-900 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de TDAH en Adultos (Escala ASRS v1.1 OMS)</a></li>
+                    <li><a href="/social/test-de-apego.html" class="text-pink-700 font-bold hover:text-pink-900 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Estilos de Apego Afectivo (Escala ECR)</a></li>
+                    <li><a href="/social/test-de-personalidad.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Personalidad Completo</a></li>
                     <li><a href="/social/test-de-ansiedad.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Ansiedad (GAD-7)</a></li>
                     <li><a href="/social/test-de-autoestima.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Autoestima (Rosenberg)</a></li>
                     <li><a href="/social/test-de-estres-burnout.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Estrés y Burnout</a></li>
-                    <li><a href="/social/test-de-depresion.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Depresión (Informativo)</a></li>
-                    <li><a href="/social/test-de-narcisismo.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Narcisismo</a></li>
+                    <li><a href="/social/test-de-depresion.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Depresión (PHQ-9 Informativo)</a></li>
+                    <li><a href="/social/test-de-narcisismo.html" class="text-gray-700 hover:text-green-600 hover:underline flex items-center"><span class="mr-2">🔹</span> Test de Narcisismo (NPI)</a></li>
                 </ul>
             </div>
         </div>

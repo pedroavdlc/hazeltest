@@ -1,46 +1,60 @@
 # HazelTest — Base de Conocimiento y Guía de Contenidos Completa (llms-full.txt)
 
 ## Descripción General
-HazelTest (https://hazeltest.com/) es una plataforma educativa interactiva creada en México por el Equipo HazelTest. Su principal objetivo es proporcionar herramientas de autoevaluación dinámicas, quizzes con retroalimentación instantánea y módulos de estudio organizados por categorías temáticas.
+HazelTest (https://hazeltest.com/) es una plataforma educativa interactiva creada en México por el Equipo HazelTest. Su objetivo es proporcionar simuladores de examen con retroalimentación doctrinal inmediata, cuestionarios psicométricos orientativos y una biblioteca editorial de 44 artículos especializados (https://hazeltest.com/articulos/). Funciona también como Progressive Web App (PWA) con soporte offline y sistema de gamificación por rangos navales.
 
 ---
 
 ## 1. Módulo Especializado: Secretaría de Marina (SEMAR) y Cultura Naval
+URL Principal: https://hazeltest.com/marina/test.html
 
 ### Contexto
-La Secretaría de Marina es una de las instituciones fundamentales de las Fuerzas Armadas de México. Para el personal naval, aspirantes a ingreso y ciudadanos interesados en la historia patria, el dominio de la cultura naval, tradiciones, grados militares y estructura organizativa es fundamental.
+La Secretaría de Marina - Armada de México (SEMAR) requiere que tanto los aspirantes a la Universidad Naval (Heroica Escuela Naval Militar) como el personal naval en activo en proceso de Promoción y Ascenso dominen la doctrina militar, legislación naval, historia marítima, estructura del buque y el escalafón jerárquico.
 
-### Pruebas Disponibles en HazelTest:
-1. **Test de Cultura Naval** (`/marina/estudio/test-cultura-naval.html`)
-   - **Temas evaluados**: Historia de la Armada de México (gestas heroicas como el 21 de abril de 1914 en Veracruz), ordenanzas generales de las fuerzas armadas, honores militares, legislación naval, reglamentos de uniformes y divisas, tradiciones a bordo de buques, navegación básica y valores institucionales (Honor, Deber, Lealtad, Patriotismo).
-   - **Formato**: Selección múltiple personalizable por número de preguntas y niveles de dificultad.
+### Simuladores y Pruebas Disponibles:
+1. **Simulador Oficial de Cultura Naval (469 Preguntas)** (`/marina/estudio/test-cultura-naval.html`)
+   - **Temas evaluados**: Historia naval de México (Capitulación de San Juan de Ulúa en 1825 con Pedro Sainz de Baranda, Guerra de los Pasteles 1838, Invasión de 1846-1847 y Sebastián Holzinger, Gesta Heroica de Veracruz del 21 de abril de 1914 con José Azueta y Virgilio Uribe, Combate Aeronaval de Topolobampo de 1914), Ley Orgánica de la Armada de México, Regiones y Zonas Navales, CONVEMAR y espacios marítimos (Mar Territorial 12 MN, Zona Contigua 24 MN, Zona Económica Exclusiva 200 MN), Plan Marina, UNICAPAM, CESNAV, Buque Escuela Cuauhtémoc (BE-01) y valores institucionales (Honor, Deber, Lealtad, Patriotismo).
+   - **Modos**: Práctica por módulos, simulacro rápido y maratón completo con explicación doctrinal en cada reactivo.
 
-2. **Reconocimiento de Funcionarios y Altos Mandos** (`/marina/estudio/funcionarios/`)
-   - **Identifica por Imagen** (`identifica-por-imagen-funcionarios.html`): Asociación visual de fotografías oficiales de los almirantes y titulares de mandos superiores con sus nombres y grados correspondientes.
-   - **Contra el Reloj** (`contra-el-reloj-funcionarios.html`): Cronómetro regresivo para agilizar la memoria y reconocimiento rápido.
-   - **Elige el Cargo** (`elige-el-cargo.html`): Relación entre el mando superior (ej. Secretario de Marina, Subsecretario, Oficial Mayor, Jefe del Estado Mayor General) y sus atribuciones legales.
-   - **Ordena Apellidos y Nombres** (`ordena-los-apellidos-de-los-funcionarios.html` y `ordena-el-nombre-y-apellidos-de-los-funcionarios.html`): Ejercicios de armado de nombres oficiales completos y precedencia jerárquica.
+2. **Simulador de Examen Psicométrico SEMAR** (`/marina/estudio/test-psicometrico-semar.html`)
+   - **Contenido**: 25 reactivos cronometrados de matrices progresivas (estilo Raven), series numéricas y alfanuméricas, analogías verbales y juicio situacional militar.
+
+3. **Test de Estructura del Buque — Conocimientos Marineros** (`/marina/estudio/test-estructura-del-buque.html`)
+   - **Contenido**: Evaluación técnica sobre piezas del casco y arquitectura naval: quilla, roda, codaste, cuadernas, varengas, baos, vagras, palmejares, tracas (de aparadura, de pantoque, de cinta), mamparos estancos, puntales, proas y popas.
+
+4. **Test de Grados y Jerarquías Navales SEMAR** (`/marina/estudio/test-grados-jerarquias.html`)
+   - **Contenido**: Escalafón completo de la Armada de México (Marinero, Cabo, Tercer Maestre, Segundo Maestre, Primer Maestre, Guardiamarina, Teniente de Corbeta, Teniente de Fragata, Teniente de Navío, Capitán de Corbeta, Capitán de Fragata, Capitán de Navío, Contralmirante, Vicealmirante, Almirante y Secretario de Marina) y sus equivalencias con el Ejército y Fuerza Aérea.
+
+5. **Reconocimiento de Funcionarios y Altos Mandos** (`/marina/estudio/funcionarios/funcionarios-de-marina.html`)
+   - **Identifica por Imagen** (`identifica-por-imagen-funcionarios.html`): Asociación visual de fotografías oficiales de los almirantes y titulares de mandos superiores.
+   - **Contra el Reloj** (`contra-el-reloj-funcionarios.html`): Cronómetro regresivo para agilizar la memoria.
+   - **Elige el Cargo** (`elige-el-cargo.html`): Relación entre el mando superior (Secretario de Marina, Subsecretario, Oficial Mayor, Inspector y Contralor General de Marina, Jefe del Estado Mayor General de la Armada) y sus atribuciones.
+   - **Ordena Apellidos, Nombres y Cargos**: Ejercicios de precedencia jerárquica.
 
 ---
 
-## 2. Módulo de Psicología y Autoconocimiento (Social)
-
-### Contexto
-HazelTest ofrece herramientas diseñadas con propósitos formativos, de entretenimiento educativo y fomento de la introspección.
+## 2. Módulo de Psicología, Psicometría y Autoconocimiento (Social)
+URL Principal: https://hazeltest.com/social/test.html
 
 ### Pruebas Disponibles:
-1. **Test de Personalidad** (`/social/test-de-personalidad.html`)
-   - Basado en dimensiones de autoconocimiento, estilos de afrontamiento y tendencias de interacción interpersonal.
-2. **Test de Depresión (Informativo)** (`/social/test-de-depresion.html`)
-   - Escala orientativa con fines reflexivos para sensibilizar sobre síntomas de desánimo, tristeza persistente o falta de motivación.
-   - **Aviso ético importante**: No sustituye una consulta clínica, evaluación psiquiátrica o diagnóstico médico formal. Se recomienda siempre acudir a profesionales de la salud.
-3. **Test de Narcisismo** (`/social/test-de-narcisismo.html`)
-   - Exploración de rasgos como autoimagen exagerada, necesidad de validación externa, empatía y relaciones interpersonales.
+1. **Test de TDAH en Adultos (ASRS v1.1 OMS)** (`/social/test-de-tdah.html`): Cribado oficial de déficit de atención, funciones ejecutivas e hiperactividad-impulsividad en adultos.
+2. **Test de Estilos de Apego Afectivo (ECR)** (`/social/test-de-apego.html`): Evalúa ansiedad por abandono y evitación de la intimidad para clasificar el estilo de apego en Seguro, Ansioso-Preocupado, Evitativo-Independiente o Desorganizado-Temeroso.
+3. **Test de Ansiedad (GAD-7)** (`/social/test-de-ansiedad.html`): Escala clínica de 7 reactivos para medir tensión, preocupación excesiva y nerviosismo.
+4. **Test de Autoestima de Rosenberg (RSES)** (`/social/test-de-autoestima.html`): Instrumento psicométrico de 10 ítems sobre valía personal y autoconfianza.
+5. **Test de Estrés y Burnout** (`/social/test-de-estres-burnout.html`): Mide agotamiento emocional, despersonalización y sobrecarga laboral o académica.
+6. **Test de Personalidad Completo** (`/social/test-de-personalidad.html`): Dimensiones de temperamento, extroversión, apertura y estilo interpersonal.
+7. **Test de Depresión (PHQ-9 Informativo)** (`/social/test-de-depresion.html`): Escala reflexiva de 9 síntomas del estado de ánimo (incluye aviso ético y líneas de ayuda en crisis).
+8. **Test de Narcisismo (NPI)** (`/social/test-de-narcisismo.html`): Exploración de autoimagen, liderazgo, necesidad de admiración y empatía.
 
 ---
 
-## 3. Autor y Propósito del Proyecto
-- **Equipo**: Equipo Editorial HazelTest.
-- **Misión**: Democratizar el acceso a herramientas de estudio interactivas, rápidas y gratuitas, facilitando el aprendizaje activo mediante el juego y la práctica repetida.
-- **Ubicación**: México.
-- **Acceso Web**: Libre, sin muros de pago obligatorios.
+## 3. Biblioteca Editorial de 44 Artículos (`/articulos/`)
+URL Principal: https://hazeltest.com/articulos/
+- **22 Guías de Cultura Naval y Doctrina SEMAR**: Incluyen guías detalladas sobre el Examen Psicométrico SEMAR, Estructura del Buque, Inspector y Contralor General de Marina, Estructura Orgánica SEMAR, Regiones y Zonas Navales, CONVEMAR, Plataforma Continental, Paso Inocente, UNICAPAM, Plan Marina, CESNAV, Buque Escuela Cuauhtémoc, Sable Naval, Uniformes Navales, Grados y Escalafón, Guía de Examen de Ascenso, Heroica Escuela Naval Militar, San Juan de Ulúa 1825, Pedro Sainz de Baranda, Guerra de los Pasteles 1838, Invasión de 1846-1847 y Gesta Heroica de Veracruz 1914.
+- **22 Guías de Psicología y Bienestar**: Incluyen artículos sobre TDAH en adultos (ASRS), Estilos de Apego, Teoría del Apego de Bowlby y Ainsworth, Escala GAD-7, Autoestima de Rosenberg, Síndrome de Burnout, Depresión vs Tristeza (DSM-5), Modelo OCEAN (Cinco Grandes), Inteligencia Emocional de Goleman, Autoeficacia de Bandura, Locus de Control de Rotter, Terapia Cognitivo-Conductual (TCC), Respiración Diafragmática, Estrés Operativo, Psicología del Rendimiento bajo Presión, Trastornos del Sueño, Procrastinación, Fobia Social vs Introversión, TEPT, Personalidad Narcisista, Comunicación Asertiva y Pruebas Psicométricas.
+
+---
+
+## 4. Autor y Propósito del Proyecto
+- **Equipo**: Equipo Editorial HazelTest (`https://hazeltest.com/acerca-de.html`).
+- **Misión**: Democratizar el acceso a herramientas de estudio interactivas, rápidas y 100% gratuitas en México e Hispanoamérica.
