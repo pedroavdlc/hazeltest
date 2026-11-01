@@ -1,5 +1,5 @@
-// Service Worker para HazelTest (Modo Offline y Cache PWA v12)
-const CACHE_NAME = 'hazeltest-cache-v12';
+// Service Worker para HazelTest (Modo Offline y Cache PWA v13)
+const CACHE_NAME = 'hazeltest-cache-v13';
 
 const STATIC_ASSETS = [
   '/',
@@ -21,6 +21,7 @@ const STATIC_ASSETS = [
   '/categorias.html',
   '/mapa-del-sitio.html',
   '/contacto.html',
+  '/marina/como-entrar-a-la-marina.html',
   '/marina/test.html',
   '/marina/estudio/test-cultura-naval.html',
   '/marina/estudio/test-grados-jerarquias.html',
@@ -89,8 +90,10 @@ self.addEventListener('fetch', (event) => {
   if (event.request.method !== 'GET') return;
   const url = new URL(event.request.url);
 
-  // Excluir dominios externos de terceros
+  // Excluir endpoints dinámicos de comentarios y dominios externos de terceros
   if (
+    url.pathname.startsWith('/api/') ||
+    url.pathname.includes('comentarios-ingreso-marina.json') ||
     url.hostname.includes('google') ||
     url.hostname.includes('googlesyndication') ||
     url.hostname.includes('gstatic') ||

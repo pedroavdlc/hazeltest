@@ -1,0 +1,66 @@
+{
+  "actualizado": "2026-10-31T23:30:00Z",
+  "seguridad": "Filtro activo Anti-XSS, Anti-SQLi y Anti-Enlaces Maliciosos",
+  "comentarios": [
+    {
+      "id": "semar-seed-1",
+      "autor": "Carlos M. (Veracruz)",
+      "modalidad": "Universidad Naval (UNINAV)",
+      "fecha": "2026-10-24",
+      "mensaje": "Hola compañeros, mido 1.66 m y tengo 18 años con promedio de 8.4 en prepa. ¿Para Ingeniería en Sistemas Navales piden saber nadar desde el examen en Antón Lizardo o allá te enseñan?",
+      "likes": 19,
+      "verificado": true,
+      "respuesta_oficial": "Cumples edad, estatura y promedio. En la Fase Definitiva en Antón Lizardo sí evalúan prueba básica de flotabilidad y desplazamiento en alberca (25 a 50 metros estilo libre), por lo que te recomendamos practicar natación básica al menos 2 meses antes."
+    },
+    {
+      "id": "semar-seed-2",
+      "autor": "Fernanda G.",
+      "modalidad": "Sanidad Naval",
+      "fecha": "2026-10-26",
+      "mensaje": "Tengo un tatuaje pequeño de 5x4 cm en el omóplato izquierdo, son unas flores sin frases ni nada ofensivo. ¿Puedo causar alta en Enfermería o Contratación de Sanidad Naval?",
+      "likes": 24,
+      "verificado": true,
+      "respuesta_oficial": "Sí es permitido siempre que no supere 10x10 cm, no contenga imágenes ofensivas o apología del delito, no cubra más del 10% de la superficie corporal y quede totalmente cubierto al portar los uniformes oficiales (incluyendo falda o uniforme deportivo)."
+    },
+    {
+      "id": "semar-seed-3",
+      "autor": "Luis Ángel R.",
+      "modalidad": "Infantería de Marina",
+      "fecha": "2026-10-27",
+      "mensaje": "Fui a preguntar a la Zona Naval y me dijeron que necesito la e.firma vigente del SAT para contratación directa como Infante de Marina. ¿Alguien sabe si aceptan solo la Constancia de Situación Fiscal?",
+      "likes": 16,
+      "verificado": true,
+      "respuesta_oficial": "Para causar alta en contratación operativa y administrativa es indispensable tanto la Constancia de Situación Fiscal (RFC) como la e.firma (FIEL) vigente en memoria USB, ya que se requiere para tus trámites oficiales de nómina federal y declaración patrimonial."
+    },
+    {
+      "id": "semar-seed-4",
+      "autor": "Diana Paola T.",
+      "modalidad": "Universidad Naval (UNINAV)",
+      "fecha": "2026-10-28",
+      "mensaje": "Estoy en último semestre de bachillerato y aún no me entregan el certificado final, solo tengo constancia con calificaciones hasta quinto semestre con 8.7. ¿Me puedo registrar a la convocatoria de Médico Cirujano Naval?",
+      "likes": 21,
+      "verificado": true,
+      "respuesta_oficial": "¡Sí! La convocatoria de UNINAV permite registrarte cursando el 6.º semestre presentando una constancia oficial de estudios con calificaciones desglosadas y promedio mínimo de 7.5, comprometiéndote a entregar el certificado concluido antes de la fecha de internamiento en agosto."
+    },
+    {
+      "id": "semar-seed-5",
+      "autor": "Jorge Alberto H.",
+      "modalidad": "Profesionista / Técnico",
+      "fecha": "2026-10-29",
+      "mensaje": "Tengo 28 años y título con cédula profesional en Ingeniería Electrónica. ¿Todavía alcanzo edad para entrar por contratación directa a la Marina o el límite es solo 20 años?",
+      "likes": 14,
+      "verificado": true,
+      "respuesta_oficial": "El límite de 20 años aplica únicamente para cadetes de la Universidad Naval. Para causar alta directa como Profesionista (Subteniente o Primer Maestre según vacante y perfil), la edad general va de 18 hasta 30 años cumplidos (e incluso hasta 35 en ciertas especialidades médicas o técnicas según necesidad institucional)."
+    },
+    {
+      "id": "semar-seed-6",
+      "autor": "Miguel S. (Sinaloa)",
+      "modalidad": "Infantería de Marina",
+      "fecha": "2026-10-30",
+      "mensaje": "Cuidado raza, en redes sociales un perfil falso me pedía depósito en tienda de conveniencia para supuestamente apartar folio médico en SEMAR. Fui directo a la Octava Región Naval y me confirmaron que todo el trámite es 100 por ciento gratuito.",
+      "likes": 38,
+      "verificado": true,
+      "respuesta_oficial": "Excelente aporte para alertar a otros aspirantes. La Secretaría de Marina NO tiene gestores, intermediarios ni cobra por folios, exámenes médicos o plazas en contrataciones directas."
+    }
+  ]
+}

@@ -102,10 +102,10 @@
             <!-- Botones de Filtro Rápido por Categoría -->
             <div class="flex flex-wrap items-center justify-center gap-2 mt-4 text-xs font-semibold">
                 <button type="button" class="filter-btn active px-3.5 py-1.5 rounded-full bg-blue-900 text-white transition shadow-sm" data-category="all">
-                    Todos (44)
+                    Todos (45)
                 </button>
                 <button type="button" class="filter-btn px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 hover:border-blue-400 transition" data-category="naval">
-                    ⚓ Cultura Naval (22)
+                    ⚓ Cultura Naval (23)
                 </button>
                 <button type="button" class="filter-btn px-3.5 py-1.5 rounded-full bg-white text-slate-700 border border-slate-200 hover:border-emerald-400 transition" data-category="psicologia">
                     🧠 Psicología y Emociones (22)
@@ -113,7 +113,7 @@
             </div>
 
             <div id="search-counter" class="text-center text-xs text-slate-500 mt-3 font-medium">
-                Mostrando los 44 artículos educativos
+                Mostrando los 45 artículos educativos
             </div>
         </div>
 
@@ -138,6 +138,24 @@
 
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 
+                    <a href="/marina/como-entrar-a-la-marina.html" class="article-card block bg-white p-6 rounded-xl border-2 border-emerald-400 hover:border-emerald-600 shadow-sm hover:shadow-md transition flex flex-col group relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-emerald-600 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-bl">Guía 2026</div>
+                        <div class="flex justify-between items-center text-xs font-bold text-emerald-800 uppercase tracking-wider mb-2">
+                            <span>Ingreso y Reclutamiento SEMAR</span>
+                            <span class="text-slate-400 font-normal">12 min</span>
+                        </div>
+                        <h3 class="text-base font-bold text-slate-900 group-hover:text-blue-900 transition mb-2">
+                            Cómo Entrar a la Marina (SEMAR) 2026: Requisitos, Edad, Estatura, Documentos y Universidad Naval
+                        </h3>
+                        <p class="text-xs text-slate-600 leading-relaxed mb-4 flex-grow line-clamp-3">
+                            Guía completa de las 2 vías oficiales: Contratación Directa (Infantería, Servicios, Profesionistas) y Universidad Naval (UNINAV), calculadora de IMC, tatuajes y foro seguro de dudas.
+                        </p>
+                        <div class="pt-3 border-t border-slate-100 text-xs font-semibold text-emerald-700 flex justify-between items-center">
+                            <span>Abrir guía y calculadora</span>
+                            <span>➔</span>
+                        </div>
+                    </a>
+
                     <a href="/articulos/examen-psicometrico-semar-guia-consejos.html" class="article-card block bg-white p-6 rounded-xl border-2 border-sky-300 hover:border-blue-500 shadow-sm hover:shadow-md transition flex flex-col group relative overflow-hidden">
                         <div class="absolute top-0 right-0 bg-sky-600 text-white text-[10px] font-black uppercase px-2 py-0.5 rounded-bl">Nuevo</div>
                         <div class="flex justify-between items-center text-xs font-bold text-sky-800 uppercase tracking-wider mb-2">
@@ -1012,7 +1030,7 @@
             } else if (currentCategory !== 'all') {
                 searchCounter.textContent = `Mostrando ${visibleCount} artículos de ${currentCategory === 'naval' ? 'Cultura Naval' : 'Psicología'}`;
             } else {
-                searchCounter.textContent = `Mostrando los 40 artículos educativos`;
+                searchCounter.textContent = `Mostrando los ${visibleCount} artículos educativos`;
             }
         }
 
