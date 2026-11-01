@@ -4,7 +4,7 @@
   <!-- Página Principal -->
   <url>
     <loc>https://hazeltest.com/</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -45,7 +45,7 @@
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/test-cultura-naval.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -57,47 +57,47 @@
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/funcionarios-de-marina.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
 
   <!-- Quizzes de Funcionarios -->
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/contra-el-reloj-funcionarios.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/identifica-por-imagen-funcionarios.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/elige-el-cargo.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/ordena-los-apellidos-de-los-funcionarios.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/ordena-el-nombre-y-apellidos-de-los-funcionarios.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/estudio/funcionarios/ordena-los-cargos-de-los-funcionarios.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <priority>0.8</priority>
   </url>
 
   <url>
@@ -116,27 +116,27 @@
   </url>
   <url>
     <loc>https://hazeltest.com/social/test-de-personalidad.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/social/test-de-ansiedad.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/social/test-de-autoestima.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/social/test-de-estres-burnout.html</loc>
-    <lastmod>2026-09-20</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/social/test-de-depresion.html</loc>
@@ -169,7 +169,7 @@
   <!-- Sección Biblioteca de Artículos y Ensayos -->
   <url>
     <loc>https://hazeltest.com/articulos/</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -193,9 +193,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/biografia-pedro-sainz-de-baranda.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/buque-escuela-cuauhtemoc-embajador.html</loc>
@@ -223,9 +223,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/convemar-espacios-maritimos-mexicanos.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/depresion-vs-tristeza-criterios-dsm5.html</loc>
@@ -235,9 +235,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/escala-autoestima-rosenberg-psicometria.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/estructura-organica-secretaria-de-marina.html</loc>
@@ -307,9 +307,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/locus-de-control-interno-vs-externo.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/modelo-personalidad-cinco-grandes-ocean.html</loc>
@@ -355,9 +355,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/regiones-y-zonas-navales-mexico.html</loc>
-    <lastmod>2026-10-26</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/respiracion-diafragmatica-ataques-panico.html</loc>
@@ -373,9 +373,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/sindrome-burnout-agotamiento-laboral.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/sistema-educativo-naval-cesnav.html</loc>
@@ -397,9 +397,9 @@
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/trastorno-ansiedad-generalizada-gad7.html</loc>
-    <lastmod>2026-09-21</lastmod>
+    <lastmod>2026-10-31</lastmod>
     <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/articulos/trastorno-estres-postraumatico-tept.html</loc>

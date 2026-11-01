@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test Visual: Identifica Mandos de Marina por Foto | HazelTest</title>
+    <title>Identifica por Foto a los 5 Marinas SEMAR 2026: Test Visual | HazelTest</title>
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
     <!-- Google tag (gtag.js) -->
@@ -16,8 +16,8 @@
     </script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Pon a prueba tu agudeza visual reconociendo a los altos mandos y secretarios de la Marina SEMAR a partir de sus fotografías oficiales. ¡Pruébalo gratis!">
-    <meta name="keywords" content="identificar funcionarios marina foto, reconocimiento visual mandos semar, imagenes almirantes armada mexico">
+    <meta name="description" content="Reconoce por fotografía oficial a los 5 Marinas y Altos Mandos de la Secretaría de Marina (SEMAR 2026). Test visual interactivo gratis para revistas y ascensos.">
+    <meta name="keywords" content="5 marinas semar 2026 fotos, identificar funcionarios marina foto, reconocimiento visual mandos semar, imagenes almirantes armada mexico">
     <link rel="canonical" href="https://hazeltest.com/marina/estudio/funcionarios/identifica-por-imagen-funcionarios.html">
 
     <!-- Geo & Localization Tags -->
@@ -49,11 +49,12 @@
     <meta property="twitter:image" content="https://hazeltest.com/hazeltest-og.webp">
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/hazeltest-theme.css">
-    <script src="/hazeltest-app.js?v=2.0"></script>
+    <script src="/hazeltest-app.js?v=2.1"></script>
 
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8587395236666686" crossorigin="anonymous"></script>
@@ -201,8 +202,8 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl mx-auto mb-8 text-xs font-semibold text-slate-700">
                     <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                        <span class="block text-blue-700 font-bold text-sm">6 Reactivos</span>
-                        Fotos oficiales SEMAR
+                        <span class="block text-blue-700 font-bold text-sm">7 Reactivos</span>
+                        Fotos oficiales SEMAR 2026
                     </div>
                     <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
                         <span class="block text-emerald-700 font-bold text-sm">Feedback</span>
@@ -326,12 +327,13 @@
         // --- Ruta Base para las Imágenes ---
         const basePathImagenes_q1 = "imgdelos5marinas/";
 
-        // --- Datos Base de Funcionarios ---
+        // --- Datos Base de Funcionarios (Actualizado SEMAR 2026) ---
         const funcionariosInfo_q1 = [
             { nombre: "Almirante Raymundo Pedro Morales Ángeles", archivoBase: "raymundo-pedro-morales-angeles.webp" },
             { nombre: "Almirante José Barradas Cobos", archivoBase: "jose-barradas-cobos.webp" },
-            { nombre: "Almirante Francisco Guillermo Escamilla Cázares", archivoBase: "francisco-guillermo-escamilla-cazares.webp" },
             { nombre: "Almirante Gerardo de Jesús Toledo Guzmán", archivoBase: "Gerardo-de-Jesús-Toledo-Guzmán.webp" },
+            { nombre: "Almirante Francisco Guillermo Escamilla Cázares", archivoBase: "francisco-guillermo-escamilla-cazares.webp" },
+            { nombre: "Almirante Carlos Eduardo L'Eglise Escamilla", archivoBase: "carlos-eduardo-leglise-escamilla.jpg" },
             { nombre: "Almirante José Manuel Salinas Pérez", archivoBase: "José-Manuel-Salinas-Pérez.webp" },
             { nombre: "Capitán de Altura Manuel Fernando Gutiérrez Gallardo", archivoBase: "Manuel-Fernando-Gutiérrez-Gallardo.webp" }
         ];
@@ -342,11 +344,11 @@
             const opcionesIncorrectas = funcionariosInfo_q1
                 .filter((_, index) => index !== indexCorrecto)
                 .map(info => basePathImagenes_q1 + info.archivoBase);
-            const opciones = [archivoCorrectoCompleto, ...opcionesIncorrectas];
-            while (opciones.length < 6) { 
-                opciones.push(opcionesIncorrectas[(opciones.length - 1) % opcionesIncorrectas.length]); 
+            for (let i = opcionesIncorrectas.length - 1; i > 0; i--) {
+                const j = Math.floor(Math.random() * (i + 1));
+                [opcionesIncorrectas[i], opcionesIncorrectas[j]] = [opcionesIncorrectas[j], opcionesIncorrectas[i]];
             }
-            const opcionesFinales = opciones.slice(0, 6);
+            const opcionesFinales = [archivoCorrectoCompleto, ...opcionesIncorrectas.slice(0, 5)];
             return { nombre: infoCorrecta.nombre, imagenCorrecta: archivoCorrectoCompleto, opcionesImagen: opcionesFinales };
         });
 

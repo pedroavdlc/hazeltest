@@ -1,11 +1,19 @@
-// Service Worker para HazelTest (Modo Offline y Cache PWA v10)
-const CACHE_NAME = 'hazeltest-cache-v10';
+// Service Worker para HazelTest (Modo Offline y Cache PWA v12)
+const CACHE_NAME = 'hazeltest-cache-v12';
 
 const STATIC_ASSETS = [
   '/',
   '/articulos/',
   '/articulos/estructura-del-buque-conocimientos-marineros.html',
+  '/articulos/estructura-organica-secretaria-de-marina.html',
   '/articulos/inspector-y-contralor-general-de-marina.html',
+  '/articulos/biografia-pedro-sainz-de-baranda.html',
+  '/articulos/regiones-y-zonas-navales-mexico.html',
+  '/articulos/convemar-espacios-maritimos-mexicanos.html',
+  '/articulos/locus-de-control-interno-vs-externo.html',
+  '/articulos/escala-autoestima-rosenberg-psicometria.html',
+  '/articulos/sindrome-burnout-agotamiento-laboral.html',
+  '/articulos/trastorno-ansiedad-generalizada-gad7.html',
   '/articulos/tdah-en-adultos-sintomas-diagnostico-asrs.html',
   '/articulos/estilos-de-apego-ansioso-evitativo-seguro.html',
   '/articulos/examen-psicometrico-semar-guia-consejos.html',

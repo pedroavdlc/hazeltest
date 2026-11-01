@@ -5,7 +5,7 @@
     'use strict';
 
     // 1. Registro de Service Worker para PWA Offline con auto-actualización
-    const CURRENT_CACHE = 'hazeltest-cache-v10';
+    const CURRENT_CACHE = 'hazeltest-cache-v12';
     if ('serviceWorker' in navigator) {
         window.addEventListener('load', () => {
             // Purgar cachés antiguas si existen
@@ -20,9 +20,9 @@
                 });
             }
 
-            navigator.serviceWorker.register('/sw.js?v=4.4')
+            navigator.serviceWorker.register('/sw.js?v=4.6')
                 .then(reg => {
-                    console.log('✓ Service Worker v4.4 registrado:', reg.scope);
+                    console.log('✓ Service Worker v4.6 registrado:', reg.scope);
                     reg.update(); // Forzar verificación de actualización
                 })
                 .catch(err => console.debug('Service Worker no registrado:', err));

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Test de Apellidos: Mandos de la Secretaría de Marina | HazelTest</title>
+    <title>Test de Apellidos: Los 5 Marinas y Mandos SEMAR 2026 | HazelTest</title>
     <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 
     <!-- Google tag (gtag.js) -->
@@ -16,8 +16,8 @@
     </script>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="¿Conoces los apellidos paterno y materno de los almirantes de SEMAR? Pon a prueba tu precisión nominal en este test interactivo de mandos navales.">
-    <meta name="keywords" content="apellidos almirantes semar, funcionarios marina armada mexico, examen doctrina naval apellidos">
+    <meta name="description" content="¿Conoces los apellidos paterno y materno de los 5 Marinas y almirantes de SEMAR 2026? Pon a prueba tu precisión nominal en este test interactivo.">
+    <meta name="keywords" content="5 marinas semar 2026 apellidos, apellidos almirantes semar, funcionarios marina armada mexico, examen doctrina naval apellidos">
     <link rel="canonical" href="https://hazeltest.com/marina/estudio/funcionarios/ordena-los-apellidos-de-los-funcionarios.html">
 
     <!-- Geo & Localization Tags -->
@@ -49,11 +49,12 @@
     <meta property="twitter:image" content="https://hazeltest.com/hazeltest-og.webp">
 
     <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { darkMode: 'class' };</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="/hazeltest-theme.css">
-    <script src="/hazeltest-app.js?v=2.0"></script>
+    <script src="/hazeltest-app.js?v=2.1"></script>
 
     <!-- Google AdSense -->
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8587395236666686" crossorigin="anonymous"></script>
@@ -204,7 +205,7 @@
 
                 <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 max-w-xl mx-auto mb-8 text-xs font-semibold text-slate-700">
                     <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
-                        <span class="block text-teal-700 font-bold text-sm">6 Preguntas</span>
+                        <span class="block text-teal-700 font-bold text-sm">7 Preguntas</span>
                         2 apellidos por reactivo
                     </div>
                     <div class="p-3 bg-slate-50 rounded-xl border border-slate-200">
@@ -309,10 +310,11 @@
         const funcionariosInfo_g = [
             { grado: "Almirante", nombrePila: "Raymundo Pedro", apellidos: ["Morales", "Ángeles"], puesto: "Secretario de Marina", archivoBase: "raymundo-pedro-morales-angeles.webp" },
             { grado: "Almirante", nombrePila: "José", apellidos: ["Barradas", "Cobos"], puesto: "Subsecretario de Marina", archivoBase: "jose-barradas-cobos.webp" },
-            { grado: "Almirante", nombrePila: "Francisco Guillermo", apellidos: ["Escamilla", "Cázares"], puesto: "Oficial Mayor", archivoBase: "francisco-guillermo-escamilla-cazares.webp" },
-            { grado: "Almirante", nombrePila: "Gerardo de Jesús", apellidos: ["Toledo", "Guzmán"], puesto: "Inspector y Contralor General de Marina", archivoBase: "Gerardo-de-Jesús-Toledo-Guzmán.webp" },
-            { grado: "Almirante", nombrePila: "José Manuel", apellidos: ["Salinas", "Pérez"], puesto: "Jefe del Estado Mayor General de la Armada", archivoBase: "José-Manuel-Salinas-Pérez.webp" },
-            { grado: "Capitán de Altura", nombrePila: "Manuel Fernando", apellidos: ["Gutiérrez", "Gallardo"], puesto: "Coordinador General de Puertos y Marina Mercante", archivoBase: "Manuel-Fernando-Gutiérrez-Gallardo.webp" }
+            { grado: "Almirante", nombrePila: "Gerardo de Jesús", apellidos: ["Toledo", "Guzmán"], puesto: "Subsecretario de Asuntos Marítimos y Portuarios", archivoBase: "Gerardo-de-Jesús-Toledo-Guzmán.webp" },
+            { grado: "Almirante", nombrePila: "Francisco Guillermo", apellidos: ["Escamilla", "Cázares"], puesto: "Oficial Mayor de Marina", archivoBase: "francisco-guillermo-escamilla-cazares.webp" },
+            { grado: "Almirante", nombrePila: "Carlos Eduardo", apellidos: ["L'Eglise", "Escamilla"], puesto: "Inspector y Contralor General de Marina", archivoBase: "carlos-eduardo-leglise-escamilla.jpg" },
+            { grado: "Almirante", nombrePila: "José Manuel", apellidos: ["Salinas", "Pérez"], puesto: "Jefe de Operaciones Navales", archivoBase: "José-Manuel-Salinas-Pérez.webp" },
+            { grado: "Capitán de Altura", nombrePila: "Manuel Fernando", apellidos: ["Gutiérrez", "Gallardo"], puesto: "Titular de la Unidad de Puertos y Marina Mercante", archivoBase: "Manuel-Fernando-Gutiérrez-Gallardo.webp" }
         ];
 
         function shuffleArray(array) {
