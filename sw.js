@@ -1,5 +1,5 @@
-// Service Worker para HazelTest (Modo Offline y Cache PWA v13)
-const CACHE_NAME = 'hazeltest-cache-v13';
+// Service Worker para HazelTest (Modo Offline y Cache PWA v14)
+const CACHE_NAME = 'hazeltest-cache-v14';
 
 const STATIC_ASSETS = [
   '/',
@@ -22,6 +22,10 @@ const STATIC_ASSETS = [
   '/mapa-del-sitio.html',
   '/contacto.html',
   '/marina/como-entrar-a-la-marina.html',
+  '/marina/convocatoria-universidad-naval-uninav.html',
+  '/marina/examen-medico-tatuajes-marina.html',
+  '/marina/pruebas-fisicas-natacion-marina.html',
+  '/marina/sueldos-prestaciones-marina-semar.html',
   '/marina/test.html',
   '/marina/estudio/test-cultura-naval.html',
   '/marina/estudio/test-grados-jerarquias.html',

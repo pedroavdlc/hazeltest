@@ -39,9 +39,33 @@
   <!-- Categoría Marina -->
   <url>
     <loc>https://hazeltest.com/marina/como-entrar-a-la-marina.html</loc>
-    <lastmod>2026-10-31</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://hazeltest.com/marina/convocatoria-universidad-naval-uninav.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hazeltest.com/marina/examen-medico-tatuajes-marina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hazeltest.com/marina/pruebas-fisicas-natacion-marina.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://hazeltest.com/marina/sueldos-prestaciones-marina-semar.html</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://hazeltest.com/marina/test.html</loc>
