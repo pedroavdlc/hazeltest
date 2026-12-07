@@ -1,5 +1,5 @@
-// Service Worker para HazelTest (Modo Offline y Cache PWA v14)
-const CACHE_NAME = 'hazeltest-cache-v14';
+// Service Worker para HazelTest (Modo Offline y Cache PWA v15)
+const CACHE_NAME = 'hazeltest-cache-v15';
 
 const STATIC_ASSETS = [
   '/',
